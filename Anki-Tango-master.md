@@ -1,5 +1,3 @@
-# Anki-Tango-master
-
 自动生成可导入 [Anki](https://github.com/ankitects/anki) 的日语单词本（TXT 格式，使用**制表符**分隔字段）。单词本内容取自小学馆的《日中辞典》。
 
 环境需求：python、pykakasi 库。
